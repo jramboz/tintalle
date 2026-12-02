@@ -62,7 +62,7 @@ app = BUNDLE(
     info_plist={
         "NSPrincipalClass": "NSApplication",
         "NSAppleScriptEnabled": False,
-        "CFBundleShortVersionString": "0.7.0",
+        "CFBundleShortVersionString": "0.8.0",
         "CFBundleDevelopmentRegion": "en",
         "CFBundleLocalizations": [
             "en",

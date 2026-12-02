@@ -28,7 +28,7 @@ import glob
 import tempfile
 import shutil
 
-script_version = '0.7.0'
+script_version = '0.8.0'
 script_authors = 'Jason Ramboz'
 script_repo = 'https://github.com/jramboz/tintalle'
 
